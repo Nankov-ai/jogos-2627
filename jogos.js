@@ -125,7 +125,7 @@ window.JOGOS = [
   "equipa": "G",
   "serie": "5",
   "jornada": 7,
-  "inicio": "2026-11-28T10:30",
+  "inicio": "2026-11-28T09:00",
   "emCasa": false,
   "adversario": "Col. S. J. Brito",
   "campo": "Campo Colégio São João de Brito",
